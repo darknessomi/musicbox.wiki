@@ -1,7 +1,6 @@
 ### 1. 总览
 
-在所有的交互中，均需要在cookie中添加这对键值`appver=1.5.2;`
-
+在所有的交互中，均需要
 >cookie中添加`appver=2.0.2`
 >referer设置为`http://music.163.com`
 
