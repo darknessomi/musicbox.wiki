@@ -294,3 +294,6 @@ http://music.163.com/api/cloud/media/url?id=29881275&uid=37734080&quality=h
 随后pc会请求
 
 /2LrzOopZvDTHbpM-LJm86w==/7852712045676588.mp3?v=17509840 （这是另一个曲子的链接，和另外一个曲子的fid对应，原来曲子的连接地址被我刷掉了。）测试了一下前面的字符串和现行api.py里面的encrypted_id(id)函数返回的是一样的。
+
+整个playlist json文件如下:
+https://gist.github.com/darknessomi/5eb366ac2cbf1dd49192
