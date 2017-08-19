@@ -1,4 +1,4 @@
-####2015年7月份，网易云音乐停用了使用已久的旧登录API
+#### 2015年7月份，网易云音乐停用了使用已久的旧登录API
 
 原有的 ```http://music.163.com/api/login```
 和 ```http://music.163.com/api/login/cellphone``` 均不能使用
@@ -6,7 +6,7 @@
 新 API 被修改为 ```http://music.163.com/weapi/login/cellphone```
 和 ```http://music.163.com/weapi/login``` ,并且将账户信息进行了多重加密进行传输。
 
-###加密算法
+### 加密算法
 
 核心过程如下
 
@@ -33,7 +33,7 @@ AES加密的具体算法为:AES-128-CBC，输出格式为base64
 AES加密时需要指定iv：```0102030405060708```  
 AES加密时需要padding  
 
-```
+```py
 def aesEncrypt(text, secKey):
     pad = 16 - len(text) % 16
     text = text + pad * chr(pad)
@@ -53,7 +53,7 @@ RSA 加密采用非常规填充方式，既不是PKCS1也不是PKCS1_OAEP，网�
 加密过程 ```convertUtf8toHex(reversedText)^e%N```  
 输入过程中需要对加密字符串进行 hex 格式转码
 
-```
+```py
 def rsaEncrypt(text, pubKey, modulus):
     text = text[::-1]
     rs = int(text.encode('hex'), 16)**int(pubKey, 16)%int(modulus, 16)
@@ -71,7 +71,7 @@ pubKey = '010001'
 
 Python 随机数生成
 
-```
+```py
 def createSecretKey(size):
     return (''.join(map(lambda xx: (hex(ord(xx))[2:]), os.urandom(size))))[0:16]
 ```
