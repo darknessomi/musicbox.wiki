@@ -91,11 +91,31 @@ def encrypted_request(text):
                 "csrf_token": csrf
             }
 ```
-
 ids 为歌曲id的列表。br为数字，即为比特率。
 
 返回的结果中包含url。可能会有url的过期时间，不过具体测试时间>1h，即不为返回参数中的expr。
 
 当网易云因为版权问题下架曲子之后，该api返回404.
+
+### 增加播放列表
+**http://music.163.com/weapi/playlist/create?csrf_token=**
+内容:
+```
+          req = {
+               "name":"playlistname",
+               "csrf_token": csrf
+          }
+```
+
+### 给播放列表增加歌曲,支持多首歌曲
+内容:
+```
+          req = {
+               "trackIds":[songId1,songId2],
+               "pid":"playlistId",
+               "op":"add",
+               "csrf_token": csrf
+          }
+```
 ====
 20170218 => http://www.jianshu.com/p/3269321e0df5
