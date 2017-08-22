@@ -1,6 +1,6 @@
 网易基本上全面启用了新版的API。深坑！
 
-###加密方式：
+### 加密方式：
 
 访问网址： http://music.163.com/weapi/xxx?csrf_token=xxx.
 
@@ -47,7 +47,7 @@ def encrypted_request(text):
 ```
 
 
-###获取用户歌单
+### 获取用户歌单
 
 **URL:http://music.163.com/weapi/user/playlist?csrf_token=**
 
@@ -61,7 +61,7 @@ def encrypted_request(text):
             }
 ```
 
-###获取歌单详情
+### 获取歌单详情
 
 **URL:http://music.163.com/weapi/v3/playlist/detail?csrf_token=**
 
@@ -78,7 +78,7 @@ def encrypted_request(text):
 ```
 这个api的返回结果和以前的不一样。包含的不是歌曲的所有信息，而且歌曲的结构也有所改变。同时可以获取网络云盘的曲子。
 
-###获取歌曲URL：
+### 获取歌曲URL：
 
 **URL:http://music.163.com/weapi/song/enhance/player/url?csrf_token=**
 
