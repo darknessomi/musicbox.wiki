@@ -24,7 +24,7 @@ __offset__: 偏移数量，用于分页
 
 __MUSIC_U__: 意义不明(非必须参数)
 
-####示例
+#### 示例
 `curl -d "s=玫瑰色的你&limit=20&type=1&offset=0"  -b "appver=1.5.2;" http://music.163.com/api/search/get/`
 
 结果：
@@ -70,11 +70,11 @@ __MUSIC_U__: 意义不明(非必须参数)
 }
 ```
 
-###3. 获取歌手专辑列表
+### 3. 获取歌手专辑列表
 `GET http://music.163.com/api/artist/albums/[artist_id]/`
 
  其中`artist_id`用歌手id替换
-####参数
+#### 参数
 __offset__: 偏移数量，用于分页
 
 __limit__: 返回数量
@@ -138,12 +138,12 @@ __limit__: 返回数量
     }
 }
 ```
-###4. 获取专辑音乐列表
+### 4. 获取专辑音乐列表
 `GET http://music.163.com/api/album/[album_id]/`
 
  其中`album_id`用专辑id替换
 
-####示例
+#### 示例
 `curl  -b "appver=1.5.2;" "http://music.163.com/api/album/32311/"`
 
 结果：
@@ -295,12 +295,12 @@ __limit__: 返回数量
     "code": 200
 }
 ```
-###5. 下载音乐文件
+### 5. 下载音乐文件
 `GET http://m1.music.126.net/[encrypted_song_id]/[song_dfsId].mp3`
 
  其中`song_dfsId`为歌曲id，同一歌曲不同比特率有不同的id，见上结果。`encrypted_song_id`为`song_dfsId`加密后的字符串。
 
-####歌曲id加密代码
+#### 歌曲id加密代码
 ```python
 import md5
 
